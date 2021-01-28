@@ -10,6 +10,11 @@ Requisitos minimos para instalar Moodle
 * Memoria: 512 (mínimo), 1GB o más es fuertemente recomendado. ...
 * Considere servidores separados para el "frente en web" y la base de datos.
 
+![](https://github.com/guillemtala/UF4-A1-Instalacion-Moodle/blob/main/13.PNG)
+
+![](https://github.com/guillemtala/UF4-A1-Instalacion-Moodle/blob/main/14.PNG)
+
+![](https://github.com/guillemtala/UF4-A1-Instalacion-Moodle/blob/main/15.PNG)
 
 ![](https://github.com/guillemtala/UF4-A1-Instalacion-Moodle/blob/main/1.PNG)
 
