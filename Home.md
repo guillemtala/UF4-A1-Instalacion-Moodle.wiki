@@ -10,11 +10,19 @@ Requisitos minimos para instalar Moodle
 * Memoria: 512 (mínimo), 1GB o más es fuertemente recomendado. ...
 * Considere servidores separados para el "frente en web" y la base de datos.
 
+Para empezar la descarga vamos al siguiente link https://download.moodle.org/ y escogemos la opción para descargar.
+
 ![](https://github.com/guillemtala/UF4-A1-Instalacion-Moodle/blob/main/13.PNG)
+
+Nos saldrá esta pantalla y escogemos la opción en .zip.
 
 ![](https://github.com/guillemtala/UF4-A1-Instalacion-Moodle/blob/main/14.PNG)
 
+Descomprimimos el fichero y lo colocamos en la carpeta htdocs del Xampp.
+
 ![](https://github.com/guillemtala/UF4-A1-Instalacion-Moodle/blob/main/15.PNG)
+
+Una vez hecho eso iniciamos el Xampp y ponemos en el buscador localhost/moodle/ y nos aparecerá la instalación del moodle
 
 ![](https://github.com/guillemtala/UF4-A1-Instalacion-Moodle/blob/main/1.PNG)
 
