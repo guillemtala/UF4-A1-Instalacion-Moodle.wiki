@@ -38,18 +38,34 @@ En los ajustes de la base de datos ponemos la siguiente información y le damos 
 
 ![](https://github.com/guillemtala/UF4-A1-Instalacion-Moodle/blob/main/4.PNG)
 
+Le damos a continuar.
+
 ![](https://github.com/guillemtala/UF4-A1-Instalacion-Moodle/blob/main/5.PNG)
+
+Vamos al archivo php del Xampp y buscamos ;extension=intl y quitamos el punto y coma.
 
 ![](https://github.com/guillemtala/UF4-A1-Instalacion-Moodle/blob/main/6.PNG)
 
+Nos saldrá esta pagina y le damos a siguiente.
+
 ![](https://github.com/guillemtala/UF4-A1-Instalacion-Moodle/blob/main/7.PNG)
+
+Aquí le damos a actualizar base de datos.
 
 ![](https://github.com/guillemtala/UF4-A1-Instalacion-Moodle/blob/main/8.PNG)
 
+Empezara un proceso y cuando acabe le damos a continuar.
+
 ![](https://github.com/guillemtala/UF4-A1-Instalacion-Moodle/blob/main/9.PNG)
+
+En este apartado ponemos nuestros datos donde nos lo piden y le damos a siguiente.
 
 ![](https://github.com/guillemtala/UF4-A1-Instalacion-Moodle/blob/main/10.PNG)
 
+Aquí ponemos el nombre del sitio y le damos a siguiente.
+
 ![](https://github.com/guillemtala/UF4-A1-Instalacion-Moodle/blob/main/11.PNG)
+
+Y ya tendríamos el Moodle instalado en local.
 
 ![](https://github.com/guillemtala/UF4-A1-Instalacion-Moodle/blob/main/12.PNG)
