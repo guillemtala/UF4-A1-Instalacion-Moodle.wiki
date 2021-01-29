@@ -22,13 +22,19 @@ Descomprimimos el fichero y lo colocamos en la carpeta htdocs del Xampp.
 
 ![](https://github.com/guillemtala/UF4-A1-Instalacion-Moodle/blob/main/15.PNG)
 
-Una vez hecho eso iniciamos el Xampp y ponemos en el buscador localhost/moodle/ y nos aparecerá la instalación del moodle
+Una vez hecho eso iniciamos el Xampp y ponemos en el buscador localhost/moodle/ y nos aparecerá la instalación del moodle. Escogemos el idioma y le damos a siguiente.
 
 ![](https://github.com/guillemtala/UF4-A1-Instalacion-Moodle/blob/main/1.PNG)
 
+Le damos a siguiente.
+
 ![](https://github.com/guillemtala/UF4-A1-Instalacion-Moodle/blob/main/2.PNG)
 
+Escogemos la base de datos que sera la de MariaDB y le damos a siguiente.
+
 ![](https://github.com/guillemtala/UF4-A1-Instalacion-Moodle/blob/main/3.PNG)
+
+En los ajustes de la base de datos ponemos la siguiente información y le damos a siguiente.
 
 ![](https://github.com/guillemtala/UF4-A1-Instalacion-Moodle/blob/main/4.PNG)
 
